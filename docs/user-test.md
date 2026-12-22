@@ -13,6 +13,8 @@ Use the **Typical import** vault for the first version and **Heavy user** for th
 
 With five people the order can't be balanced, and the vault changes along with the version. Read the result as a signal, not proof.
 
+The plain lists are sorted by name, which is a neutral guess. Proton's real order wasn't checked. The email login comes first in both vaults' three fixes, so someone who sees three fixes first may look for email in the lists. Note it if they do.
+
 ## Say
 
 1. "You've just moved your passwords into this app. The sites are made up. Tap Import."

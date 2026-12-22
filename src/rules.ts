@@ -94,10 +94,11 @@ export function isDone(v: Vault, fix: Fix): boolean {
   return fix.action === '2fa' ? l.has2fa : l.hiddenEmail
 }
 
-/** The plain lists used as the comparison version. */
+/** The plain lists used as the comparison version. Sorted by name, so the order gives no hint about what matters. */
 export function plainLists(v: Vault): { title: string; fixes: Fix[] }[] {
+  const byName = [...v.logins].sort((a, b) => (a.site < b.site ? -1 : 1))
   const pick = (action: Action, reason: Reason, test: (l: Login) => boolean) =>
-    v.logins.filter(test).map(l => ({ loginId: l.id, action, reason }))
+    byName.filter(test).map(l => ({ loginId: l.id, action, reason }))
   return [
     { title: 'Compromised passwords', fixes: pick('password', 'compromised', l => isCompromised(v, l)) },
     { title: 'Reused passwords', fixes: pick('password', 'reused', l => reuseCount(v, l) > 1) },
