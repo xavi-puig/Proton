@@ -1,0 +1,3040 @@
+[
+ {
+  "id": "typical",
+  "name": "Typical import",
+  "about": "84 logins. One password shared by email and five other sites.",
+  "logins": [
+   {
+    "id": "postwren-mail",
+    "site": "Postwren Mail",
+    "category": "email",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "marrow-bank",
+    "site": "Marrow Bank",
+    "category": "bank",
+    "password": "pw-marrow-bank",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "amber-market",
+    "site": "Amber Market",
+    "category": "shopping",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "birch-forum",
+    "site": "Birch Forum",
+    "category": "other",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "cobble-travel",
+    "site": "Cobble Travel",
+    "category": "other",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "drift-shoes",
+    "site": "Drift Shoes",
+    "category": "shopping",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "ember-radio",
+    "site": "Ember Radio",
+    "category": "other",
+    "password": "shared-a",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "fable-recipes",
+    "site": "Fable Recipes",
+    "category": "other",
+    "password": "pw-fable-recipes",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "gable-tickets",
+    "site": "Gable Tickets",
+    "category": "other",
+    "password": "pw-gable-tickets",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "hollow-books",
+    "site": "Hollow Books",
+    "category": "shopping",
+    "password": "pw-hollow-books",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "iris-fitness",
+    "site": "Iris Fitness",
+    "category": "other",
+    "password": "pw-iris-fitness",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "juniper-games",
+    "site": "Juniper Games",
+    "category": "other",
+    "password": "pw-juniper-games",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "kettle-market",
+    "site": "Kettle Market",
+    "category": "shopping",
+    "password": "pw-kettle-market",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "lumen-forum",
+    "site": "Lumen Forum",
+    "category": "other",
+    "password": "pw-lumen-forum",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "moss-travel",
+    "site": "Moss Travel",
+    "category": "other",
+    "password": "pw-moss-travel",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "nettle-shoes",
+    "site": "Nettle Shoes",
+    "category": "shopping",
+    "password": "pw-nettle-shoes",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "otter-radio",
+    "site": "Otter Radio",
+    "category": "other",
+    "password": "pw-otter-radio",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "amber-recipes",
+    "site": "Amber Recipes",
+    "category": "other",
+    "password": "pw-amber-recipes",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "birch-tickets",
+    "site": "Birch Tickets",
+    "category": "other",
+    "password": "pw-birch-tickets",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "cobble-books",
+    "site": "Cobble Books",
+    "category": "shopping",
+    "password": "pw-cobble-books",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "drift-fitness",
+    "site": "Drift Fitness",
+    "category": "other",
+    "password": "pw-drift-fitness",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "ember-games",
+    "site": "Ember Games",
+    "category": "other",
+    "password": "pw-ember-games",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "fable-market",
+    "site": "Fable Market",
+    "category": "shopping",
+    "password": "pw-fable-market",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "gable-forum",
+    "site": "Gable Forum",
+    "category": "other",
+    "password": "pw-gable-forum",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "hollow-travel",
+    "site": "Hollow Travel",
+    "category": "other",
+    "password": "pw-hollow-travel",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "iris-shoes",
+    "site": "Iris Shoes",
+    "category": "shopping",
+    "password": "pw-iris-shoes",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "juniper-radio",
+    "site": "Juniper Radio",
+    "category": "other",
+    "password": "pw-juniper-radio",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "kettle-recipes",
+    "site": "Kettle Recipes",
+    "category": "other",
+    "password": "pw-kettle-recipes",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "lumen-tickets",
+    "site": "Lumen Tickets",
+    "category": "other",
+    "password": "pw-lumen-tickets",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "moss-books",
+    "site": "Moss Books",
+    "category": "shopping",
+    "password": "pw-moss-books",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "nettle-fitness",
+    "site": "Nettle Fitness",
+    "category": "other",
+    "password": "pw-nettle-fitness",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "otter-games",
+    "site": "Otter Games",
+    "category": "other",
+    "password": "pw-otter-games",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "birch-market",
+    "site": "Birch Market",
+    "category": "shopping",
+    "password": "pw-birch-market",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "cobble-forum",
+    "site": "Cobble Forum",
+    "category": "other",
+    "password": "pw-cobble-forum",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "drift-travel",
+    "site": "Drift Travel",
+    "category": "other",
+    "password": "pw-drift-travel",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "ember-shoes",
+    "site": "Ember Shoes",
+    "category": "shopping",
+    "password": "pw-ember-shoes",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "fable-radio",
+    "site": "Fable Radio",
+    "category": "other",
+    "password": "pw-fable-radio",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "gable-recipes",
+    "site": "Gable Recipes",
+    "category": "other",
+    "password": "pw-gable-recipes",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "hollow-tickets",
+    "site": "Hollow Tickets",
+    "category": "other",
+    "password": "pw-hollow-tickets",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "iris-books",
+    "site": "Iris Books",
+    "category": "shopping",
+    "password": "pw-iris-books",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "juniper-fitness",
+    "site": "Juniper Fitness",
+    "category": "other",
+    "password": "pw-juniper-fitness",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "kettle-games",
+    "site": "Kettle Games",
+    "category": "other",
+    "password": "pw-kettle-games",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "lumen-market",
+    "site": "Lumen Market",
+    "category": "shopping",
+    "password": "pw-lumen-market",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "moss-forum",
+    "site": "Moss Forum",
+    "category": "other",
+    "password": "pw-moss-forum",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "nettle-travel",
+    "site": "Nettle Travel",
+    "category": "other",
+    "password": "pw-nettle-travel",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "otter-shoes",
+    "site": "Otter Shoes",
+    "category": "shopping",
+    "password": "pw-otter-shoes",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "amber-radio",
+    "site": "Amber Radio",
+    "category": "other",
+    "password": "pw-amber-radio",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "birch-recipes",
+    "site": "Birch Recipes",
+    "category": "other",
+    "password": "pw-birch-recipes",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "cobble-tickets",
+    "site": "Cobble Tickets",
+    "category": "other",
+    "password": "pw-cobble-tickets",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "drift-books",
+    "site": "Drift Books",
+    "category": "shopping",
+    "password": "pw-drift-books",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "ember-fitness",
+    "site": "Ember Fitness",
+    "category": "other",
+    "password": "pw-ember-fitness",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "fable-games",
+    "site": "Fable Games",
+    "category": "other",
+    "password": "pw-fable-games",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "gable-market",
+    "site": "Gable Market",
+    "category": "shopping",
+    "password": "pw-gable-market",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "hollow-forum",
+    "site": "Hollow Forum",
+    "category": "other",
+    "password": "pw-hollow-forum",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "iris-travel",
+    "site": "Iris Travel",
+    "category": "other",
+    "password": "pw-iris-travel",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "juniper-shoes",
+    "site": "Juniper Shoes",
+    "category": "shopping",
+    "password": "pw-juniper-shoes",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "kettle-radio",
+    "site": "Kettle Radio",
+    "category": "other",
+    "password": "pw-kettle-radio",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "lumen-recipes",
+    "site": "Lumen Recipes",
+    "category": "other",
+    "password": "pw-lumen-recipes",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "moss-tickets",
+    "site": "Moss Tickets",
+    "category": "other",
+    "password": "pw-moss-tickets",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "nettle-books",
+    "site": "Nettle Books",
+    "category": "shopping",
+    "password": "pw-nettle-books",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "otter-fitness",
+    "site": "Otter Fitness",
+    "category": "other",
+    "password": "pw-otter-fitness",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "amber-games",
+    "site": "Amber Games",
+    "category": "other",
+    "password": "pw-amber-games",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "cobble-market",
+    "site": "Cobble Market",
+    "category": "shopping",
+    "password": "pw-cobble-market",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "drift-forum",
+    "site": "Drift Forum",
+    "category": "other",
+    "password": "shared-b",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "ember-travel",
+    "site": "Ember Travel",
+    "category": "other",
+    "password": "shared-b",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "fable-shoes",
+    "site": "Fable Shoes",
+    "category": "shopping",
+    "password": "shared-b",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "gable-radio",
+    "site": "Gable Radio",
+    "category": "other",
+    "password": "shared-b",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "hollow-recipes",
+    "site": "Hollow Recipes",
+    "category": "other",
+    "password": "shared-b",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "iris-tickets",
+    "site": "Iris Tickets",
+    "category": "other",
+    "password": "shared-b",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "juniper-books",
+    "site": "Juniper Books",
+    "category": "shopping",
+    "password": "shared-b",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "kettle-fitness",
+    "site": "Kettle Fitness",
+    "category": "other",
+    "password": "pw-kettle-fitness",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "lumen-games",
+    "site": "Lumen Games",
+    "category": "other",
+    "password": "pw-lumen-games",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "moss-market",
+    "site": "Moss Market",
+    "category": "shopping",
+    "password": "pw-moss-market",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "nettle-forum",
+    "site": "Nettle Forum",
+    "category": "other",
+    "password": "pw-nettle-forum",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "otter-travel",
+    "site": "Otter Travel",
+    "category": "other",
+    "password": "pw-otter-travel",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "amber-shoes",
+    "site": "Amber Shoes",
+    "category": "shopping",
+    "password": "pw-amber-shoes",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "birch-radio",
+    "site": "Birch Radio",
+    "category": "other",
+    "password": "pw-birch-radio",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "cobble-recipes",
+    "site": "Cobble Recipes",
+    "category": "other",
+    "password": "pw-cobble-recipes",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "drift-tickets",
+    "site": "Drift Tickets",
+    "category": "other",
+    "password": "pw-drift-tickets",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "ember-books",
+    "site": "Ember Books",
+    "category": "shopping",
+    "password": "pw-ember-books",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "fable-fitness",
+    "site": "Fable Fitness",
+    "category": "other",
+    "password": "pw-fable-fitness",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "gable-games",
+    "site": "Gable Games",
+    "category": "other",
+    "password": "pw-gable-games",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "hollow-market",
+    "site": "Hollow Market",
+    "category": "shopping",
+    "password": "pw-hollow-market",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "iris-forum",
+    "site": "Iris Forum",
+    "category": "other",
+    "password": "pw-iris-forum",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   }
+  ],
+  "compromised": [],
+  "aliasesUsed": 0
+ },
+ {
+  "id": "breach",
+  "name": "Known breach",
+  "about": "46 logins. One password is already in a breach.",
+  "logins": [
+   {
+    "id": "postwren-mail",
+    "site": "Postwren Mail",
+    "category": "email",
+    "password": "pw-postwren-mail",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": true,
+    "hiddenEmail": false
+   },
+   {
+    "id": "marrow-bank",
+    "site": "Marrow Bank",
+    "category": "bank",
+    "password": "pw-marrow-bank",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "tallow-outdoor",
+    "site": "Tallow Outdoor",
+    "category": "shopping",
+    "password": "leaked",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "amber-market",
+    "site": "Amber Market",
+    "category": "shopping",
+    "password": "pw-amber-market",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "birch-forum",
+    "site": "Birch Forum",
+    "category": "other",
+    "password": "leaked",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "cobble-travel",
+    "site": "Cobble Travel",
+    "category": "other",
+    "password": "pw-cobble-travel",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "drift-shoes",
+    "site": "Drift Shoes",
+    "category": "shopping",
+    "password": "pw-drift-shoes",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "ember-radio",
+    "site": "Ember Radio",
+    "category": "other",
+    "password": "pw-ember-radio",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "fable-recipes",
+    "site": "Fable Recipes",
+    "category": "other",
+    "password": "pw-fable-recipes",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "gable-tickets",
+    "site": "Gable Tickets",
+    "category": "other",
+    "password": "pw-gable-tickets",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "hollow-books",
+    "site": "Hollow Books",
+    "category": "shopping",
+    "password": "pw-hollow-books",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "iris-fitness",
+    "site": "Iris Fitness",
+    "category": "other",
+    "password": "pw-iris-fitness",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "juniper-games",
+    "site": "Juniper Games",
+    "category": "other",
+    "password": "pw-juniper-games",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "kettle-market",
+    "site": "Kettle Market",
+    "category": "shopping",
+    "password": "pw-kettle-market",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "lumen-forum",
+    "site": "Lumen Forum",
+    "category": "other",
+    "password": "pw-lumen-forum",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "moss-travel",
+    "site": "Moss Travel",
+    "category": "other",
+    "password": "pw-moss-travel",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "nettle-shoes",
+    "site": "Nettle Shoes",
+    "category": "shopping",
+    "password": "pw-nettle-shoes",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "otter-radio",
+    "site": "Otter Radio",
+    "category": "other",
+    "password": "pw-otter-radio",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "amber-recipes",
+    "site": "Amber Recipes",
+    "category": "other",
+    "password": "pw-amber-recipes",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "birch-tickets",
+    "site": "Birch Tickets",
+    "category": "other",
+    "password": "pw-birch-tickets",
+    "weak": true,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "cobble-books",
+    "site": "Cobble Books",
+    "category": "shopping",
+    "password": "pw-cobble-books",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "drift-fitness",
+    "site": "Drift Fitness",
+    "category": "other",
+    "password": "pw-drift-fitness",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "ember-games",
+    "site": "Ember Games",
+    "category": "other",
+    "password": "pw-ember-games",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "fable-market",
+    "site": "Fable Market",
+    "category": "shopping",
+    "password": "pw-fable-market",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "gable-forum",
+    "site": "Gable Forum",
+    "category": "other",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "hollow-travel",
+    "site": "Hollow Travel",
+    "category": "other",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "iris-shoes",
+    "site": "Iris Shoes",
+    "category": "shopping",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "juniper-radio",
+    "site": "Juniper Radio",
+    "category": "other",
+    "password": "pw-juniper-radio",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "kettle-recipes",
+    "site": "Kettle Recipes",
+    "category": "other",
+    "password": "pw-kettle-recipes",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "lumen-tickets",
+    "site": "Lumen Tickets",
+    "category": "other",
+    "password": "pw-lumen-tickets",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "moss-books",
+    "site": "Moss Books",
+    "category": "shopping",
+    "password": "pw-moss-books",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "nettle-fitness",
+    "site": "Nettle Fitness",
+    "category": "other",
+    "password": "pw-nettle-fitness",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "otter-games",
+    "site": "Otter Games",
+    "category": "other",
+    "password": "pw-otter-games",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "birch-market",
+    "site": "Birch Market",
+    "category": "shopping",
+    "password": "pw-birch-market",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "cobble-forum",
+    "site": "Cobble Forum",
+    "category": "other",
+    "password": "pw-cobble-forum",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "drift-travel",
+    "site": "Drift Travel",
+    "category": "other",
+    "password": "pw-drift-travel",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "ember-shoes",
+    "site": "Ember Shoes",
+    "category": "shopping",
+    "password": "pw-ember-shoes",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "fable-radio",
+    "site": "Fable Radio",
+    "category": "other",
+    "password": "pw-fable-radio",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "gable-recipes",
+    "site": "Gable Recipes",
+    "category": "other",
+    "password": "pw-gable-recipes",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "hollow-tickets",
+    "site": "Hollow Tickets",
+    "category": "other",
+    "password": "pw-hollow-tickets",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "iris-books",
+    "site": "Iris Books",
+    "category": "shopping",
+    "password": "pw-iris-books",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "juniper-fitness",
+    "site": "Juniper Fitness",
+    "category": "other",
+    "password": "pw-juniper-fitness",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "kettle-games",
+    "site": "Kettle Games",
+    "category": "other",
+    "password": "pw-kettle-games",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "lumen-market",
+    "site": "Lumen Market",
+    "category": "shopping",
+    "password": "pw-lumen-market",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "moss-forum",
+    "site": "Moss Forum",
+    "category": "other",
+    "password": "pw-moss-forum",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "nettle-travel",
+    "site": "Nettle Travel",
+    "category": "other",
+    "password": "pw-nettle-travel",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   }
+  ],
+  "compromised": [
+   "leaked"
+  ],
+  "aliasesUsed": 2
+ },
+ {
+  "id": "tidy",
+  "name": "Nearly tidy",
+  "about": "20 logins. One weak password, two shops with the real email.",
+  "logins": [
+   {
+    "id": "postwren-mail",
+    "site": "Postwren Mail",
+    "category": "email",
+    "password": "pw-postwren-mail",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": true,
+    "hiddenEmail": false
+   },
+   {
+    "id": "marrow-bank",
+    "site": "Marrow Bank",
+    "category": "bank",
+    "password": "pw-marrow-bank",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": true,
+    "hiddenEmail": false
+   },
+   {
+    "id": "amber-market",
+    "site": "Amber Market",
+    "category": "shopping",
+    "password": "pw-amber-market",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "birch-forum",
+    "site": "Birch Forum",
+    "category": "other",
+    "password": "pw-birch-forum",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "cobble-travel",
+    "site": "Cobble Travel",
+    "category": "other",
+    "password": "pw-cobble-travel",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "drift-shoes",
+    "site": "Drift Shoes",
+    "category": "shopping",
+    "password": "pw-drift-shoes",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "ember-radio",
+    "site": "Ember Radio",
+    "category": "other",
+    "password": "pw-ember-radio",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": true
+   },
+   {
+    "id": "fable-recipes",
+    "site": "Fable Recipes",
+    "category": "other",
+    "password": "pw-fable-recipes",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": true
+   },
+   {
+    "id": "gable-tickets",
+    "site": "Gable Tickets",
+    "category": "other",
+    "password": "pw-gable-tickets",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": true
+   },
+   {
+    "id": "hollow-books",
+    "site": "Hollow Books",
+    "category": "shopping",
+    "password": "pw-hollow-books",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": true
+   },
+   {
+    "id": "iris-fitness",
+    "site": "Iris Fitness",
+    "category": "other",
+    "password": "pw-iris-fitness",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": true
+   },
+   {
+    "id": "juniper-games",
+    "site": "Juniper Games",
+    "category": "other",
+    "password": "pw-juniper-games",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": true
+   },
+   {
+    "id": "kettle-market",
+    "site": "Kettle Market",
+    "category": "shopping",
+    "password": "pw-kettle-market",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": true
+   },
+   {
+    "id": "lumen-forum",
+    "site": "Lumen Forum",
+    "category": "other",
+    "password": "pw-lumen-forum",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": true
+   },
+   {
+    "id": "moss-travel",
+    "site": "Moss Travel",
+    "category": "other",
+    "password": "pw-moss-travel",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": true
+   },
+   {
+    "id": "nettle-shoes",
+    "site": "Nettle Shoes",
+    "category": "shopping",
+    "password": "pw-nettle-shoes",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": true
+   },
+   {
+    "id": "otter-radio",
+    "site": "Otter Radio",
+    "category": "other",
+    "password": "pw-otter-radio",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": true
+   },
+   {
+    "id": "amber-recipes",
+    "site": "Amber Recipes",
+    "category": "other",
+    "password": "pw-amber-recipes",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": true
+   },
+   {
+    "id": "birch-tickets",
+    "site": "Birch Tickets",
+    "category": "other",
+    "password": "pw-birch-tickets",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": true
+   },
+   {
+    "id": "cobble-books",
+    "site": "Cobble Books",
+    "category": "shopping",
+    "password": "pw-cobble-books",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": true
+   }
+  ],
+  "compromised": [],
+  "aliasesUsed": 7
+ },
+ {
+  "id": "heavy",
+  "name": "Heavy user",
+  "about": "150 logins, a lot to fix, and all 10 free aliases used.",
+  "logins": [
+   {
+    "id": "postwren-mail",
+    "site": "Postwren Mail",
+    "category": "email",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "quillbox-mail",
+    "site": "Quillbox Mail",
+    "category": "email",
+    "password": "pw-quillbox-mail",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "marrow-bank",
+    "site": "Marrow Bank",
+    "category": "bank",
+    "password": "shared-b",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "fennel-savings",
+    "site": "Fennel Savings",
+    "category": "bank",
+    "password": "pw-fennel-savings",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "amber-market",
+    "site": "Amber Market",
+    "category": "shopping",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "birch-forum",
+    "site": "Birch Forum",
+    "category": "other",
+    "password": "pw-birch-forum",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "cobble-travel",
+    "site": "Cobble Travel",
+    "category": "other",
+    "password": "pw-cobble-travel",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "drift-shoes",
+    "site": "Drift Shoes",
+    "category": "shopping",
+    "password": "pw-drift-shoes",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "ember-radio",
+    "site": "Ember Radio",
+    "category": "other",
+    "password": "pw-ember-radio",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "fable-recipes",
+    "site": "Fable Recipes",
+    "category": "other",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "gable-tickets",
+    "site": "Gable Tickets",
+    "category": "other",
+    "password": "pw-gable-tickets",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "hollow-books",
+    "site": "Hollow Books",
+    "category": "shopping",
+    "password": "shared-b",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "iris-fitness",
+    "site": "Iris Fitness",
+    "category": "other",
+    "password": "pw-iris-fitness",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "juniper-games",
+    "site": "Juniper Games",
+    "category": "other",
+    "password": "pw-juniper-games",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "kettle-market",
+    "site": "Kettle Market",
+    "category": "shopping",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "lumen-forum",
+    "site": "Lumen Forum",
+    "category": "other",
+    "password": "pw-lumen-forum",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "moss-travel",
+    "site": "Moss Travel",
+    "category": "other",
+    "password": "pw-moss-travel",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "nettle-shoes",
+    "site": "Nettle Shoes",
+    "category": "shopping",
+    "password": "pw-nettle-shoes",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "otter-radio",
+    "site": "Otter Radio",
+    "category": "other",
+    "password": "shared-b",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "amber-recipes",
+    "site": "Amber Recipes",
+    "category": "other",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "birch-tickets",
+    "site": "Birch Tickets",
+    "category": "other",
+    "password": "pw-birch-tickets",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "cobble-books",
+    "site": "Cobble Books",
+    "category": "shopping",
+    "password": "pw-cobble-books",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "drift-fitness",
+    "site": "Drift Fitness",
+    "category": "other",
+    "password": "pw-drift-fitness",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "ember-games",
+    "site": "Ember Games",
+    "category": "other",
+    "password": "pw-ember-games",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "fable-market",
+    "site": "Fable Market",
+    "category": "shopping",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "gable-forum",
+    "site": "Gable Forum",
+    "category": "other",
+    "password": "shared-b",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "hollow-travel",
+    "site": "Hollow Travel",
+    "category": "other",
+    "password": "pw-hollow-travel",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "iris-shoes",
+    "site": "Iris Shoes",
+    "category": "shopping",
+    "password": "pw-iris-shoes",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "juniper-radio",
+    "site": "Juniper Radio",
+    "category": "other",
+    "password": "pw-juniper-radio",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "kettle-recipes",
+    "site": "Kettle Recipes",
+    "category": "other",
+    "password": "shared-a",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "lumen-tickets",
+    "site": "Lumen Tickets",
+    "category": "other",
+    "password": "pw-lumen-tickets",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "moss-books",
+    "site": "Moss Books",
+    "category": "shopping",
+    "password": "pw-moss-books",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "nettle-fitness",
+    "site": "Nettle Fitness",
+    "category": "other",
+    "password": "shared-b",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "otter-games",
+    "site": "Otter Games",
+    "category": "other",
+    "password": "pw-otter-games",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "birch-market",
+    "site": "Birch Market",
+    "category": "shopping",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "cobble-forum",
+    "site": "Cobble Forum",
+    "category": "other",
+    "password": "pw-cobble-forum",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "drift-travel",
+    "site": "Drift Travel",
+    "category": "other",
+    "password": "pw-drift-travel",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "ember-shoes",
+    "site": "Ember Shoes",
+    "category": "shopping",
+    "password": "pw-ember-shoes",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "fable-radio",
+    "site": "Fable Radio",
+    "category": "other",
+    "password": "pw-fable-radio",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "gable-recipes",
+    "site": "Gable Recipes",
+    "category": "other",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "hollow-tickets",
+    "site": "Hollow Tickets",
+    "category": "other",
+    "password": "pw-hollow-tickets",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "iris-books",
+    "site": "Iris Books",
+    "category": "shopping",
+    "password": "pw-iris-books",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "juniper-fitness",
+    "site": "Juniper Fitness",
+    "category": "other",
+    "password": "pw-juniper-fitness",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "kettle-games",
+    "site": "Kettle Games",
+    "category": "other",
+    "password": "pw-kettle-games",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "lumen-market",
+    "site": "Lumen Market",
+    "category": "shopping",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "moss-forum",
+    "site": "Moss Forum",
+    "category": "other",
+    "password": "pw-moss-forum",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "nettle-travel",
+    "site": "Nettle Travel",
+    "category": "other",
+    "password": "shared-b",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "otter-shoes",
+    "site": "Otter Shoes",
+    "category": "shopping",
+    "password": "pw-otter-shoes",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "amber-radio",
+    "site": "Amber Radio",
+    "category": "other",
+    "password": "pw-amber-radio",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "birch-recipes",
+    "site": "Birch Recipes",
+    "category": "other",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "cobble-tickets",
+    "site": "Cobble Tickets",
+    "category": "other",
+    "password": "pw-cobble-tickets",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "drift-books",
+    "site": "Drift Books",
+    "category": "shopping",
+    "password": "pw-drift-books",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "ember-fitness",
+    "site": "Ember Fitness",
+    "category": "other",
+    "password": "pw-ember-fitness",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "fable-games",
+    "site": "Fable Games",
+    "category": "other",
+    "password": "shared-b",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "gable-market",
+    "site": "Gable Market",
+    "category": "shopping",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "hollow-forum",
+    "site": "Hollow Forum",
+    "category": "other",
+    "password": "pw-hollow-forum",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "iris-travel",
+    "site": "Iris Travel",
+    "category": "other",
+    "password": "pw-iris-travel",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "juniper-shoes",
+    "site": "Juniper Shoes",
+    "category": "shopping",
+    "password": "pw-juniper-shoes",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "kettle-radio",
+    "site": "Kettle Radio",
+    "category": "other",
+    "password": "pw-kettle-radio",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "lumen-recipes",
+    "site": "Lumen Recipes",
+    "category": "other",
+    "password": "shared-a",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "moss-tickets",
+    "site": "Moss Tickets",
+    "category": "other",
+    "password": "shared-b",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "nettle-books",
+    "site": "Nettle Books",
+    "category": "shopping",
+    "password": "pw-nettle-books",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "otter-fitness",
+    "site": "Otter Fitness",
+    "category": "other",
+    "password": "pw-otter-fitness",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "amber-games",
+    "site": "Amber Games",
+    "category": "other",
+    "password": "pw-amber-games",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "cobble-market",
+    "site": "Cobble Market",
+    "category": "shopping",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "drift-forum",
+    "site": "Drift Forum",
+    "category": "other",
+    "password": "pw-drift-forum",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "ember-travel",
+    "site": "Ember Travel",
+    "category": "other",
+    "password": "pw-ember-travel",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "fable-shoes",
+    "site": "Fable Shoes",
+    "category": "shopping",
+    "password": "shared-b",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "gable-radio",
+    "site": "Gable Radio",
+    "category": "other",
+    "password": "pw-gable-radio",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "hollow-recipes",
+    "site": "Hollow Recipes",
+    "category": "other",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "iris-tickets",
+    "site": "Iris Tickets",
+    "category": "other",
+    "password": "pw-iris-tickets",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "juniper-books",
+    "site": "Juniper Books",
+    "category": "shopping",
+    "password": "pw-juniper-books",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "kettle-fitness",
+    "site": "Kettle Fitness",
+    "category": "other",
+    "password": "pw-kettle-fitness",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "lumen-games",
+    "site": "Lumen Games",
+    "category": "other",
+    "password": "pw-lumen-games",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "moss-market",
+    "site": "Moss Market",
+    "category": "shopping",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "nettle-forum",
+    "site": "Nettle Forum",
+    "category": "other",
+    "password": "pw-nettle-forum",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "otter-travel",
+    "site": "Otter Travel",
+    "category": "other",
+    "password": "pw-otter-travel",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "amber-shoes",
+    "site": "Amber Shoes",
+    "category": "shopping",
+    "password": "pw-amber-shoes",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "birch-radio",
+    "site": "Birch Radio",
+    "category": "other",
+    "password": "pw-birch-radio",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "cobble-recipes",
+    "site": "Cobble Recipes",
+    "category": "other",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "drift-tickets",
+    "site": "Drift Tickets",
+    "category": "other",
+    "password": "pw-drift-tickets",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "ember-books",
+    "site": "Ember Books",
+    "category": "shopping",
+    "password": "shared-b",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "fable-fitness",
+    "site": "Fable Fitness",
+    "category": "other",
+    "password": "pw-fable-fitness",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "gable-games",
+    "site": "Gable Games",
+    "category": "other",
+    "password": "pw-gable-games",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "hollow-market",
+    "site": "Hollow Market",
+    "category": "shopping",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "iris-forum",
+    "site": "Iris Forum",
+    "category": "other",
+    "password": "pw-iris-forum",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "juniper-travel",
+    "site": "Juniper Travel",
+    "category": "other",
+    "password": "pw-juniper-travel",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "kettle-shoes",
+    "site": "Kettle Shoes",
+    "category": "shopping",
+    "password": "pw-kettle-shoes",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "lumen-radio",
+    "site": "Lumen Radio",
+    "category": "other",
+    "password": "shared-b",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "moss-recipes",
+    "site": "Moss Recipes",
+    "category": "other",
+    "password": "shared-a",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "nettle-tickets",
+    "site": "Nettle Tickets",
+    "category": "other",
+    "password": "pw-nettle-tickets",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "otter-books",
+    "site": "Otter Books",
+    "category": "shopping",
+    "password": "pw-otter-books",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "amber-fitness",
+    "site": "Amber Fitness",
+    "category": "other",
+    "password": "pw-amber-fitness",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "birch-games",
+    "site": "Birch Games",
+    "category": "other",
+    "password": "pw-birch-games",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "drift-market",
+    "site": "Drift Market",
+    "category": "shopping",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "ember-forum",
+    "site": "Ember Forum",
+    "category": "other",
+    "password": "shared-b",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "fable-travel",
+    "site": "Fable Travel",
+    "category": "other",
+    "password": "pw-fable-travel",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "gable-shoes",
+    "site": "Gable Shoes",
+    "category": "shopping",
+    "password": "pw-gable-shoes",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "hollow-radio",
+    "site": "Hollow Radio",
+    "category": "other",
+    "password": "pw-hollow-radio",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "iris-recipes",
+    "site": "Iris Recipes",
+    "category": "other",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "juniper-tickets",
+    "site": "Juniper Tickets",
+    "category": "other",
+    "password": "pw-juniper-tickets",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "kettle-books",
+    "site": "Kettle Books",
+    "category": "shopping",
+    "password": "pw-kettle-books",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "lumen-fitness",
+    "site": "Lumen Fitness",
+    "category": "other",
+    "password": "shared-b",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "moss-games",
+    "site": "Moss Games",
+    "category": "other",
+    "password": "pw-moss-games",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "nettle-market",
+    "site": "Nettle Market",
+    "category": "shopping",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "otter-forum",
+    "site": "Otter Forum",
+    "category": "other",
+    "password": "pw-otter-forum",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "amber-travel",
+    "site": "Amber Travel",
+    "category": "other",
+    "password": "pw-amber-travel",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "birch-shoes",
+    "site": "Birch Shoes",
+    "category": "shopping",
+    "password": "pw-birch-shoes",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "cobble-radio",
+    "site": "Cobble Radio",
+    "category": "other",
+    "password": "pw-cobble-radio",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "drift-recipes",
+    "site": "Drift Recipes",
+    "category": "other",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "ember-tickets",
+    "site": "Ember Tickets",
+    "category": "other",
+    "password": "pw-ember-tickets",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "fable-books",
+    "site": "Fable Books",
+    "category": "shopping",
+    "password": "pw-fable-books",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "gable-fitness",
+    "site": "Gable Fitness",
+    "category": "other",
+    "password": "pw-gable-fitness",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "hollow-games",
+    "site": "Hollow Games",
+    "category": "other",
+    "password": "pw-hollow-games",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "iris-market",
+    "site": "Iris Market",
+    "category": "shopping",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "juniper-forum",
+    "site": "Juniper Forum",
+    "category": "other",
+    "password": "pw-juniper-forum",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "kettle-travel",
+    "site": "Kettle Travel",
+    "category": "other",
+    "password": "shared-b",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "lumen-shoes",
+    "site": "Lumen Shoes",
+    "category": "shopping",
+    "password": "pw-lumen-shoes",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "moss-radio",
+    "site": "Moss Radio",
+    "category": "other",
+    "password": "pw-moss-radio",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "nettle-recipes",
+    "site": "Nettle Recipes",
+    "category": "other",
+    "password": "shared-a",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "otter-tickets",
+    "site": "Otter Tickets",
+    "category": "other",
+    "password": "pw-otter-tickets",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "amber-books",
+    "site": "Amber Books",
+    "category": "shopping",
+    "password": "pw-amber-books",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "birch-fitness",
+    "site": "Birch Fitness",
+    "category": "other",
+    "password": "pw-birch-fitness",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "cobble-games",
+    "site": "Cobble Games",
+    "category": "other",
+    "password": "shared-b",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "ember-market",
+    "site": "Ember Market",
+    "category": "shopping",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "fable-forum",
+    "site": "Fable Forum",
+    "category": "other",
+    "password": "pw-fable-forum",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "gable-travel",
+    "site": "Gable Travel",
+    "category": "other",
+    "password": "pw-gable-travel",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "hollow-shoes",
+    "site": "Hollow Shoes",
+    "category": "shopping",
+    "password": "pw-hollow-shoes",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "iris-radio",
+    "site": "Iris Radio",
+    "category": "other",
+    "password": "pw-iris-radio",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "juniper-recipes",
+    "site": "Juniper Recipes",
+    "category": "other",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "kettle-tickets",
+    "site": "Kettle Tickets",
+    "category": "other",
+    "password": "shared-b",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "lumen-books",
+    "site": "Lumen Books",
+    "category": "shopping",
+    "password": "pw-lumen-books",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "moss-fitness",
+    "site": "Moss Fitness",
+    "category": "other",
+    "password": "pw-moss-fitness",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "nettle-games",
+    "site": "Nettle Games",
+    "category": "other",
+    "password": "pw-nettle-games",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "otter-market",
+    "site": "Otter Market",
+    "category": "shopping",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "amber-forum",
+    "site": "Amber Forum",
+    "category": "other",
+    "password": "pw-amber-forum",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "birch-travel",
+    "site": "Birch Travel",
+    "category": "other",
+    "password": "pw-birch-travel",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "cobble-shoes",
+    "site": "Cobble Shoes",
+    "category": "shopping",
+    "password": "shared-b",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "drift-radio",
+    "site": "Drift Radio",
+    "category": "other",
+    "password": "pw-drift-radio",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "ember-recipes",
+    "site": "Ember Recipes",
+    "category": "other",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "fable-tickets",
+    "site": "Fable Tickets",
+    "category": "other",
+    "password": "pw-fable-tickets",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "gable-books",
+    "site": "Gable Books",
+    "category": "shopping",
+    "password": "pw-gable-books",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "hollow-fitness",
+    "site": "Hollow Fitness",
+    "category": "other",
+    "password": "pw-hollow-fitness",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "iris-games",
+    "site": "Iris Games",
+    "category": "other",
+    "password": "pw-iris-games",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "juniper-market",
+    "site": "Juniper Market",
+    "category": "shopping",
+    "password": "shared-a",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "kettle-forum",
+    "site": "Kettle Forum",
+    "category": "other",
+    "password": "pw-kettle-forum",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "lumen-travel",
+    "site": "Lumen Travel",
+    "category": "other",
+    "password": "pw-lumen-travel",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "moss-shoes",
+    "site": "Moss Shoes",
+    "category": "shopping",
+    "password": "pw-moss-shoes",
+    "weak": false,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "nettle-radio",
+    "site": "Nettle Radio",
+    "category": "other",
+    "password": "pw-nettle-radio",
+    "weak": false,
+    "supports2fa": true,
+    "has2fa": false,
+    "hiddenEmail": false
+   },
+   {
+    "id": "otter-recipes",
+    "site": "Otter Recipes",
+    "category": "other",
+    "password": "shared-a",
+    "weak": true,
+    "supports2fa": false,
+    "has2fa": false,
+    "hiddenEmail": false
+   }
+  ],
+  "compromised": [],
+  "aliasesUsed": 10
+ }
+]
