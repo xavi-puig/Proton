@@ -26,7 +26,7 @@ npm install
 npm run dev
 ```
 
-`npm run build` writes one self-contained file, `dist/index.html`, which also works offline. `npm run eval` runs the 15 test vaults. `npm run data` rebuilds the four demo vaults.
+`npm run build` writes one self-contained page, which also works offline. It goes to `dist/index.html` and to `index.html` in the root, so GitHub Pages works whether it deploys from the branch or from the workflow. Edit `app.html` and `src/`, never the root `index.html`, and commit the rebuilt page. `npm run eval` runs the 15 test vaults. `npm run data` rebuilds the four demo vaults.
 
 The hypothesis, metrics, event log and demo controls sit beside the phone on a wide screen. On a phone they're behind the **Demo** button.
 

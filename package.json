@@ -4,8 +4,8 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "vite --host",
-    "build": "tsc --noEmit && vite build",
+    "dev": "vite --host --open /app.html",
+    "build": "tsc --noEmit && vite build && node scripts/place-page.ts",
     "preview": "vite preview",
     "eval": "node evals/run.ts",
     "data": "node scripts/generate-vaults.ts"
