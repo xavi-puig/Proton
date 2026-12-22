@@ -20,7 +20,7 @@ export function App() {
         <Phone s={s} send={send} />
         <button onClick={() => setPanel(true)} className="absolute right-3 top-3 min-h-11 rounded-full bg-deep/70 px-4 text-sm font-medium text-white min-[700px]:hidden">Demo</button>
       </main>
-      <div className={`${panel ? 'fixed inset-0 z-10 overflow-auto bg-white p-5' : 'hidden'} min-[700px]:static min-[700px]:block min-[700px]:w-72 min-[700px]:max-h-full min-[700px]:bg-transparent min-[700px]:p-0`}>
+      <div className={`${panel ? 'fixed inset-0 z-10 overflow-auto bg-white p-5' : 'hidden'} min-[700px]:static min-[700px]:order-first min-[700px]:block min-[700px]:max-h-full min-[700px]:w-64 min-[700px]:overflow-y-auto min-[700px]:bg-transparent min-[700px]:p-1 min-[900px]:w-88`}>
         <button onClick={() => setPanel(false)} className="mb-4 min-h-11 rounded-full bg-ink px-5 font-medium text-white min-[700px]:hidden">Back to the app</button>
         <Presenter s={s} send={send} vaults={vaults} />
       </div>

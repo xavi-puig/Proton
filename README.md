@@ -26,7 +26,7 @@ npm run dev
 
 `npm run build` writes one self-contained file, `dist/index.html`, which also works offline. `npm run eval` runs the 15 test vaults. `npm run data` rebuilds the four demo vaults.
 
-On a phone, the demo controls are behind the **Demo** button. On a wider screen they sit beside the phone.
+The hypothesis, metrics, event log and demo controls sit beside the phone on a wide screen. On a phone they're behind the **Demo** button.
 
 ## How it picks
 
@@ -63,7 +63,7 @@ Rule 1 needs to know which passwords are in a breach. Proton's public pages put 
 
 ## What the server would get
 
-Six counters, such as `fix_completed: 2`. An event has a name and nothing else, so there is no field for a site or an item. With usage sharing off, nothing is counted. The prototype sends nothing anywhere.
+Six counters, such as `fix_completed: 2`. An event has a name and nothing else, so there is no field for a site or an item. The event log on the demo screen adds the time of each event and stays in the page. With usage sharing off, nothing is recorded. The prototype sends nothing anywhere.
 
 ## Left out
 

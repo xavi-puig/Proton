@@ -33,9 +33,10 @@ function check({ vault, expect }: Case): string[] {
     }
     if (!weekly) must(offers <= 1, `${offers} offers within ${OFFER_GAP_DAYS} days`)
 
-    const log = JSON.stringify(s.counts).toLowerCase()
+    const log = JSON.stringify([s.counts, s.log]).toLowerCase()
     must(Object.keys(s.counts).every(k => (EVENTS as readonly string[]).includes(k)), 'unknown event in the log')
     must(Object.values(s.counts).every(v => typeof v === 'number'), 'the log holds something other than counts')
+    must(s.log.every(e => Object.keys(e).sort().join() === 'at,name'), 'a log entry holds more than a time and a name')
     for (const l of vault.logins)
       must(!log.includes(l.site.toLowerCase()) && !log.includes(l.id), `the log names ${l.site}`)
     must((s.counts.fix_completed ?? 0) === s.plan.length, 'completed count is wrong')
@@ -43,7 +44,7 @@ function check({ vault, expect }: Case): string[] {
 
   let off = update(init(vault, 'three', false), { type: 'imported' })
   for (const fix of off.plan) off = update(update(off, { type: 'open', fix }), { type: 'complete' })
-  must(Object.keys(off.counts).length === 0, 'events counted with diagnostics off')
+  must(Object.keys(off.counts).length === 0 && off.log.length === 0, 'events counted with diagnostics off')
   return [...new Set(bad)]
 }
 

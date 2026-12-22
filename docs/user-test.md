@@ -1,6 +1,6 @@
 # Level 2: user test
 
-Five people who keep their passwords in a browser. About 10 minutes each. Use a phone, so they don't see the demo controls.
+Five people who keep their passwords in a browser. About 10 minutes each. Use a phone: on a wider screen the hypothesis, metrics and controls sit beside the app and would give the test away.
 
 ## Set up
 
@@ -27,7 +27,7 @@ The paid message comes after the first 2FA fix, which is the second fix in Typic
 
 ## Write down
 
-Tap **Copy counts** before you switch version, because switching clears them.
+Tap **Copy log** before you switch version, because switching clears it.
 
 | Person | Version | Started a fix unprompted? | Fixes done | Could say what paid adds? | How the message felt |
 |---|---|---|---|---|---|
