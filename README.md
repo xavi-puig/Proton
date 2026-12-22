@@ -1,5 +1,7 @@
 # Three fixes first
 
+**[Open the prototype](https://xavi-puig.github.io/Proton/)**
+
 A phone prototype for the first week with a password manager. You import your passwords, the app shows three fixes in order, and you do them one at a time.
 
 **Unsolicited concept, built from public information. Not affiliated with Proton.** The app in the demo is called Latch, which is a made-up name. All sites and logins are made up, and there are no passwords in the data.
